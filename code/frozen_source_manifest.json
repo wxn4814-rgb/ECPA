@@ -1,0 +1,72 @@
+{
+  "standard_id": "R117_STANDARD_20261120",
+  "publication_name": "ECPA",
+  "scope": "Byte-identical algorithm modules and stopword lists; public wrappers are separate.",
+  "files": [
+    {
+      "path": "final_model.py",
+      "sha256": "2b212db8036a2539c0768b8a91d03ad1ab322852b78108dd7655f036e5cfea17",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "residual_match.py",
+      "sha256": "910a043da22dad8771beb7881673dd2366cd1f8b1f1816c47791b7b65ead916e",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "metrics.py",
+      "sha256": "519b42d7ac7d86227ece40a4a04d2e7b653d14334d525891255894aaff6205b1",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/common.py",
+      "sha256": "0771637680f9c5af3677dd9f713a7799b59b736f7d1918017034c90fecf53f40",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/candidate.py",
+      "sha256": "41fa59853e72fe3f6c9d8cbad2b77f83baebbcdcc14445823cbe517d6cd80f14",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/candidate_stopwords.txt",
+      "sha256": "0a101f55790d61e2a8aefc6356b60baa477a9fd8bbb7dd1e312dc2977fe65027",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/model.py",
+      "sha256": "2caf8820700848196d37488f545e3c17d8998fb0e68d8f409221b822da279d84",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/optimizer.py",
+      "sha256": "6685db92b7ad80b1a3284c469c709b7214a3d04f86e3d7e3ba0a96377825a91e",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/retained.py",
+      "sha256": "eee0e8f631f80c2826edce6b8ab9d651f2199d4084c46f3919ca9f9dd2e8fd9e",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/mechanisms.py",
+      "sha256": "f028f450153ff0d79c15adaf577e2d773f8e3c2ec68fd94a43c47516fcb206d9",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "frozen_code/stopwords.txt",
+      "sha256": "423bc6f4ff8c9190902700a43b73299a28f9485cb0f53481d0f0458e6cd6062b",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "variant/normalized_short.py",
+      "sha256": "97e0aec2f8c8a15ffd09329530a8b25ce7fe4c2189769b2e1b75206f1a5ca86c",
+      "algorithm_source_unchanged": true
+    },
+    {
+      "path": "variant/attach_short.py",
+      "sha256": "6e99bc0f080bb55a30187cf0476fedb2af3516b92c56cedf66bf965ecbd8495c",
+      "algorithm_source_unchanged": true
+    }
+  ]
+}

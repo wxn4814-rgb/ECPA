@@ -1,0 +1,28 @@
+Frozen implementation: R117_STANDARD_20261120
+Publication name: ECPA
+
+The 13 algorithm/metric/stopword files listed in frozen_source_manifest.json are
+byte-identical copies of the frozen research implementation. No third-party
+baseline implementations, model weights, or benchmark paper texts are included.
+The original internal names and comments are retained to preserve those hashes.
+The supported entry point fixes use_groups=False and mode=placement; obsolete
+research branches retained inside frozen files are not public configuration options.
+
+The portable scripts are packaging code written separately from frozen modules.
+The inference wrapper fills metadata missing from the original optimizer's
+zero-variable return: group_charge/group_proposals/variables/evidence_items=0 and
+fee=evidence["fee"]. The selected empty graph, objective, evidence and constraints
+remain unchanged. This makes empty/disjoint-input cases return empty alignments.
+Scoring partitions connected-component construction by document ID before using
+the frozen component and scoring functions. Different document pairs cannot
+share an alignment edge; this is an exact decomposition with unchanged metrics.
+
+configuration.json documents and checks the active frozen constants. It is not
+a command-line tuning mechanism. requirements.txt records the versions used for
+the public-package smoke check, not a new benchmark run.
+
+No repository-wide license grant has been added to copied source. The frozen
+source directory contains no standalone license file, and the historical stopword
+list does not name a separate origin/license. Public access does not introduce a
+new license grant. NumPy and SciPy are installed separately under their respective
+licenses; their source code is not vendored here.

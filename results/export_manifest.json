@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "file": "bootstrap.json",
+      "bytes": 13975,
+      "sha256": "eb22a46e74bed6f32d321f2be9388a0029f6df999c9b2834f45075e12c1dd252"
+    },
+    {
+      "file": "evaluation/aries/paragraph_ids.json",
+      "bytes": 629284,
+      "sha256": "b93aa149c9e23b0a3303597ada51cf331fe85d64d31b80c588920f6ffcec62b6"
+    },
+    {
+      "file": "evaluation/aries/predictions/ARIES.json",
+      "bytes": 587914,
+      "sha256": "7b0a1b93568853ecbbc6472460eaf3abc4850fdf67608ffb25a12c776876cf53"
+    },
+    {
+      "file": "evaluation/aries/predictions/arXivEdits_CRF.json",
+      "bytes": 595089,
+      "sha256": "d2c2659ebbc116fd433d73753289e40c948ccae782ae4ed502a1ab6d1346ee06"
+    },
+    {
+      "file": "evaluation/aries/predictions/arXivEdits_paragraph.json",
+      "bytes": 603713,
+      "sha256": "45317d850da3c1f0e0b2c457e1376e3904d49b96ad8ac88e13c746197a3657f6"
+    },
+    {
+      "file": "evaluation/aries/predictions/Core-count_Top-K.json",
+      "bytes": 619553,
+      "sha256": "de6a15ad5d3bcf576fd22c18daf7890c398e29195af0d3b2b1462c7900ae871b"
+    },
+    {
+      "file": "evaluation/aries/predictions/ECPA.json",
+      "bytes": 602876,
+      "sha256": "d15d916b62c6b1fe730c7f53c7d17f427a16e811e05456a45d2681bb63190931"
+    },
+    {
+      "file": "evaluation/aries/predictions/ECPA_without_competition.json",
+      "bytes": 661586,
+      "sha256": "f99b49e4a253102c165a85252156c4f85a42ed3db3251d384f9e33d562b83d48"
+    },
+    {
+      "file": "evaluation/aries/predictions/HDDiff.json",
+      "bytes": 789938,
+      "sha256": "73af03fbb618e12beb4757eafa64f278a66eeb05d3af0d707d54559af4e9d439"
+    },
+    {
+      "file": "evaluation/aries/predictions/MASSAlign.json",
+      "bytes": 569401,
+      "sha256": "02564c67aeed3df52da16821b1f4d69f410e455fac48b6ed17b08a4a53d30628"
+    },
+    {
+      "file": "evaluation/aries/predictions/Re3-prealign.json",
+      "bytes": 623793,
+      "sha256": "72c7ee4d28540205398cbfa019bad5fcf1b50b8375201667df3a9f58b5c5f8b5"
+    },
+    {
+      "file": "evaluation/aries/reference.json",
+      "bytes": 1252283,
+      "sha256": "8efdccd88fd60dec32a83a4cff0d41427d657b08f16c631161ce94d2cdd8fe9b"
+    },
+    {
+      "file": "evaluation/manifest.json",
+      "bytes": 4980,
+      "sha256": "a9f9ff8ad79b2aadcf9e7d7aee084feec76e0c1d894520111e79cdd0f0ddc7b1"
+    },
+    {
+      "file": "evaluation/re3/paragraph_ids.json",
+      "bytes": 253724,
+      "sha256": "e27a08b16850f91d9a717c5dba6ae3b513c406efe4b167fdd8deec0f36944278"
+    },
+    {
+      "file": "evaluation/re3/predictions/ARIES.json",
+      "bytes": 271478,
+      "sha256": "299a472d69e97a991c4bad53b7a1a44011651a56c211c10ef19799553348f196"
+    },
+    {
+      "file": "evaluation/re3/predictions/arXivEdits_CRF.json",
+      "bytes": 265116,
+      "sha256": "b0cfca3e0d6c25a5542a1f9cb3709a9e01a296adafa5b32b7aee7aad941b3c78"
+    },
+    {
+      "file": "evaluation/re3/predictions/arXivEdits_paragraph.json",
+      "bytes": 267442,
+      "sha256": "ca11c811892823ccec877425e72d25aa1bc6864949c1d8978ca8e4c3cc4ca9dd"
+    },
+    {
+      "file": "evaluation/re3/predictions/Core-count_Top-K.json",
+      "bytes": 279182,
+      "sha256": "6c28b1c94dacabc17e81b44e35e91d4e3c427ff857266d13a5a08d1f7f8fa679"
+    },
+    {
+      "file": "evaluation/re3/predictions/ECPA.json",
+      "bytes": 273475,
+      "sha256": "e60695e3a6169d35611b48768c119a9f04723fc5b27d386d80193465867e54f1"
+    },
+    {
+      "file": "evaluation/re3/predictions/ECPA_without_competition.json",
+      "bytes": 305891,
+      "sha256": "b9adcd9309e6717a94670468361903011823b3bf80aacc1a4085376398f862df"
+    },
+    {
+      "file": "evaluation/re3/predictions/HDDiff.json",
+      "bytes": 289383,
+      "sha256": "f17aa2856b1f8855db211baaf89e730594ae2296c72508a7d389c8e6eed46eda"
+    },
+    {
+      "file": "evaluation/re3/predictions/MASSAlign.json",
+      "bytes": 268657,
+      "sha256": "3621601437432e4451681f287864879b7fb538fe7eed04bf0b7a3b936dbc83bf"
+    },
+    {
+      "file": "evaluation/re3/predictions/Re3-prealign.json",
+      "bytes": 271426,
+      "sha256": "cb591234dc11b37d36013a1ab254b31d1064b38cc05ef35081029320456d66a6"
+    },
+    {
+      "file": "evaluation/re3/reference.json",
+      "bytes": 379610,
+      "sha256": "11f0cf6780bfa414f022635c56586699f659d30be1b18eaf926c65693c70aefe"
+    },
+    {
+      "file": "licenses/ARIES_ODC-BY-1.0.txt",
+      "bytes": 19977,
+      "sha256": "11a6d83734845ad09d809667aa219857a5b985b28c258a2eebf5677668a6bd3b"
+    },
+    {
+      "file": "licenses/Re3-Sci_CC-BY-NC-4.0.txt",
+      "bytes": 19414,
+      "sha256": "ac0317698a478896eadd22d553db4357e110921dddf46c5ecdb43e10b3b8c9c4"
+    },
+    {
+      "file": "main_results.json",
+      "bytes": 16906,
+      "sha256": "4382f4dacc865f0445e06181622b8815768b47db4dcbc3f2edbd2217e4f38c71"
+    },
+    {
+      "file": "per_document_counts.json",
+      "bytes": 180443,
+      "sha256": "8d319521eb8d8716b8835df79b7cde7de7523008d32a005855b4ae2cca5bb6aa"
+    },
+    {
+      "file": "re3_splits.json",
+      "bytes": 6535,
+      "sha256": "13796f8c1e43fba56e1a3b2ab1abb79c2aad52bcabf1e40a664ea66f0f72e629"
+    },
+    {
+      "file": "README.txt",
+      "bytes": 3282,
+      "sha256": "0799bfa8af9f8311b40d33a1eb4561905c7e4b8139581d218ce09c43a8e01d69"
+    },
+    {
+      "file": "source_mapping.json",
+      "bytes": 122639,
+      "sha256": "21090e4ed1c4e618871743f025c71aa17f0b4eaf4900f1d3ffe12b40f137a641"
+    }
+  ],
+  "total_bytes": 11048965
+}

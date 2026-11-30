@@ -1,0 +1,56 @@
+{
+  "standard_id": "R117_STANDARD_20261120",
+  "publication_name": "ECPA",
+  "candidate_budget": "min(n*m, 2*max(n,m))",
+  "core": {
+    "candidate": "residual",
+    "placement": true,
+    "competition": true,
+    "use_groups": false,
+    "whole_retention": true,
+    "short_local_fee": true,
+    "short_token_limit": 10,
+    "solver_time_limits": [
+      120,
+      300
+    ],
+    "mip_rel_gap": 0
+  },
+  "normalized_recovery": {
+    "short_token_min": 2,
+    "short_token_limit": 10,
+    "shorter_effective_coverage_min": 0.8,
+    "longer_effective_coverage_min": 0.6,
+    "mutual_best_margin_min": 0.1,
+    "matched_effective_tokens_min": 2,
+    "equation_reference_only_exception": true,
+    "require_two_real_long_anchors": true,
+    "long_anchor_more_than_short_token_limit": true,
+    "require_unused_nodes": true,
+    "equation_citation_renumbering": true,
+    "preserve_other_numeric_values": false,
+    "preserve_negation": true,
+    "preserve_math_operator_sequence": false,
+    "math_matching": "ordered_lcs_if_either_side_is_math",
+    "prose_matching": "multiset_overlap",
+    "single_pass": true
+  },
+  "residual_attachment": {
+    "short_token_min": 2,
+    "short_token_limit": 10,
+    "source_coverage_min": 0.8,
+    "residual_coverage_min": 0.6,
+    "existing_target_coverage_min": 0.6,
+    "combined_target_coverage_min": 0.8,
+    "best_margin_min": 0.1,
+    "matched_tokens_min": 2,
+    "source_neighbor_distance": 1,
+    "two_real_long_anchors": true,
+    "matching": "ordered_lcs_on_unexplained_slot",
+    "original_edges_immutable": true,
+    "compete_with_previous_free_candidates": true,
+    "uncovered_target_positions_capacity": 1,
+    "single_pass": true
+  },
+  "configuration_role": "Documentation and runtime equality check; not a tuning interface."
+}

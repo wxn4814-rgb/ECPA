@@ -1,0 +1,640 @@
+{
+  "schema_version": 1,
+  "metric_units": "fractions; multiply by 100 for percentages",
+  "datasets": {
+    "re3": {
+      "ECPA": {
+        "tp": 8358,
+        "fp": 19,
+        "fn": 70,
+        "precision": 0.9977318849230035,
+        "recall": 0.9916943521594684,
+        "f1": 0.9947039571556084,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7208,
+            "total": 7238,
+            "rate": 0.995855208621166
+          },
+          "split": {
+            "correct": 208,
+            "total": 227,
+            "rate": 0.9162995594713657
+          },
+          "merge": {
+            "correct": 162,
+            "total": 174,
+            "rate": 0.9310344827586207
+          },
+          "regroup": {
+            "correct": 71,
+            "total": 96,
+            "rate": 0.7395833333333334
+          },
+          "complex": {
+            "correct": 441,
+            "total": 497,
+            "rate": 0.8873239436619719
+          }
+        }
+      },
+      "HDDiff": {
+        "tp": 8387,
+        "fp": 494,
+        "fn": 41,
+        "precision": 0.9443756333746199,
+        "recall": 0.9951352634076887,
+        "f1": 0.9690912242186146,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 6850,
+            "total": 7238,
+            "rate": 0.9463940315004145
+          },
+          "split": {
+            "correct": 169,
+            "total": 227,
+            "rate": 0.7444933920704846
+          },
+          "merge": {
+            "correct": 138,
+            "total": 174,
+            "rate": 0.7931034482758621
+          },
+          "regroup": {
+            "correct": 60,
+            "total": 96,
+            "rate": 0.625
+          },
+          "complex": {
+            "correct": 367,
+            "total": 497,
+            "rate": 0.738430583501006
+          }
+        }
+      },
+      "Re3-prealign": {
+        "tp": 8271,
+        "fp": 45,
+        "fn": 157,
+        "precision": 0.9945887445887446,
+        "recall": 0.9813716184148078,
+        "f1": 0.9879359770664119,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7174,
+            "total": 7238,
+            "rate": 0.991157778391821
+          },
+          "split": {
+            "correct": 192,
+            "total": 227,
+            "rate": 0.8458149779735683
+          },
+          "merge": {
+            "correct": 139,
+            "total": 174,
+            "rate": 0.7988505747126436
+          },
+          "regroup": {
+            "correct": 53,
+            "total": 96,
+            "rate": 0.5520833333333334
+          },
+          "complex": {
+            "correct": 384,
+            "total": 497,
+            "rate": 0.772635814889336
+          }
+        }
+      },
+      "ARIES": {
+        "tp": 8210,
+        "fp": 105,
+        "fn": 218,
+        "precision": 0.9873722188815394,
+        "recall": 0.9741338395823446,
+        "f1": 0.9807083557307531,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7193,
+            "total": 7238,
+            "rate": 0.9937828129317491
+          },
+          "split": {
+            "correct": 165,
+            "total": 227,
+            "rate": 0.7268722466960352
+          },
+          "merge": {
+            "correct": 128,
+            "total": 174,
+            "rate": 0.735632183908046
+          },
+          "regroup": {
+            "correct": 0,
+            "total": 96,
+            "rate": 0.0
+          },
+          "complex": {
+            "correct": 293,
+            "total": 497,
+            "rate": 0.5895372233400402
+          }
+        }
+      },
+      "arXivEdits_CRF": {
+        "tp": 8050,
+        "fp": 73,
+        "fn": 378,
+        "precision": 0.9910131724732242,
+        "recall": 0.9551495016611296,
+        "f1": 0.9727508911848227,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7097,
+            "total": 7238,
+            "rate": 0.9805194805194806
+          },
+          "split": {
+            "correct": 141,
+            "total": 227,
+            "rate": 0.6211453744493393
+          },
+          "merge": {
+            "correct": 104,
+            "total": 174,
+            "rate": 0.5977011494252874
+          },
+          "regroup": {
+            "correct": 15,
+            "total": 96,
+            "rate": 0.15625
+          },
+          "complex": {
+            "correct": 260,
+            "total": 497,
+            "rate": 0.5231388329979879
+          }
+        }
+      },
+      "MASSAlign": {
+        "tp": 8160,
+        "fp": 70,
+        "fn": 268,
+        "precision": 0.991494532199271,
+        "recall": 0.9682012339819649,
+        "f1": 0.979709448913435,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7111,
+            "total": 7238,
+            "rate": 0.9824537164962697
+          },
+          "split": {
+            "correct": 182,
+            "total": 227,
+            "rate": 0.801762114537445
+          },
+          "merge": {
+            "correct": 145,
+            "total": 174,
+            "rate": 0.8333333333333334
+          },
+          "regroup": {
+            "correct": 15,
+            "total": 96,
+            "rate": 0.15625
+          },
+          "complex": {
+            "correct": 342,
+            "total": 497,
+            "rate": 0.6881287726358148
+          }
+        }
+      },
+      "arXivEdits_paragraph": {
+        "tp": 8080,
+        "fp": 115,
+        "fn": 348,
+        "precision": 0.9859670530811471,
+        "recall": 0.9587090650213573,
+        "f1": 0.9721470252060398,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 7112,
+            "total": 7238,
+            "rate": 0.9825918762088974
+          },
+          "split": {
+            "correct": 142,
+            "total": 227,
+            "rate": 0.6255506607929515
+          },
+          "merge": {
+            "correct": 106,
+            "total": 174,
+            "rate": 0.6091954022988506
+          },
+          "regroup": {
+            "correct": 15,
+            "total": 96,
+            "rate": 0.15625
+          },
+          "complex": {
+            "correct": 263,
+            "total": 497,
+            "rate": 0.5291750503018109
+          }
+        }
+      },
+      "ECPA_without_competition": {
+        "tp": 8381,
+        "fp": 1037,
+        "fn": 47,
+        "precision": 0.8898916967509025,
+        "recall": 0.9944233507356431,
+        "f1": 0.9392580970525608,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 6263,
+            "total": 7238,
+            "rate": 0.8652942801878972
+          },
+          "split": {
+            "correct": 184,
+            "total": 227,
+            "rate": 0.8105726872246696
+          },
+          "merge": {
+            "correct": 135,
+            "total": 174,
+            "rate": 0.7758620689655172
+          },
+          "regroup": {
+            "correct": 54,
+            "total": 96,
+            "rate": 0.5625
+          },
+          "complex": {
+            "correct": 373,
+            "total": 497,
+            "rate": 0.7505030181086519
+          }
+        }
+      },
+      "Core-count_Top-K": {
+        "tp": 8310,
+        "fp": 249,
+        "fn": 118,
+        "precision": 0.9709078163336838,
+        "recall": 0.9859990507831039,
+        "f1": 0.9783952434214399,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 6923,
+            "total": 7238,
+            "rate": 0.9564796905222437
+          },
+          "split": {
+            "correct": 195,
+            "total": 227,
+            "rate": 0.8590308370044053
+          },
+          "merge": {
+            "correct": 144,
+            "total": 174,
+            "rate": 0.8275862068965517
+          },
+          "regroup": {
+            "correct": 58,
+            "total": 96,
+            "rate": 0.6041666666666666
+          },
+          "complex": {
+            "correct": 397,
+            "total": 497,
+            "rate": 0.7987927565392354
+          }
+        }
+      }
+    },
+    "aries": {
+      "ECPA": {
+        "tp": 26815,
+        "fp": 195,
+        "fn": 547,
+        "precision": 0.9927804516845613,
+        "recall": 0.9800087712886485,
+        "f1": 0.9863532700654749,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 24249,
+            "total": 24689,
+            "rate": 0.9821782980274616
+          },
+          "split": {
+            "correct": 445,
+            "total": 517,
+            "rate": 0.8607350096711799
+          },
+          "merge": {
+            "correct": 374,
+            "total": 418,
+            "rate": 0.8947368421052632
+          },
+          "regroup": {
+            "correct": 107,
+            "total": 163,
+            "rate": 0.656441717791411
+          },
+          "complex": {
+            "correct": 926,
+            "total": 1098,
+            "rate": 0.843351548269581
+          }
+        }
+      },
+      "HDDiff": {
+        "tp": 27233,
+        "fp": 6673,
+        "fn": 129,
+        "precision": 0.8031911756031381,
+        "recall": 0.9952854323514363,
+        "f1": 0.8889795651890057,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 21605,
+            "total": 24689,
+            "rate": 0.8750860707197538
+          },
+          "split": {
+            "correct": 249,
+            "total": 517,
+            "rate": 0.4816247582205029
+          },
+          "merge": {
+            "correct": 203,
+            "total": 418,
+            "rate": 0.48564593301435405
+          },
+          "regroup": {
+            "correct": 39,
+            "total": 163,
+            "rate": 0.2392638036809816
+          },
+          "complex": {
+            "correct": 491,
+            "total": 1098,
+            "rate": 0.4471766848816029
+          }
+        }
+      },
+      "Re3-prealign": {
+        "tp": 26714,
+        "fp": 1061,
+        "fn": 648,
+        "precision": 0.9618001800180018,
+        "recall": 0.9763175206490754,
+        "f1": 0.9690044797504398,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 23471,
+            "total": 24689,
+            "rate": 0.9506662886305642
+          },
+          "split": {
+            "correct": 361,
+            "total": 517,
+            "rate": 0.6982591876208898
+          },
+          "merge": {
+            "correct": 300,
+            "total": 418,
+            "rate": 0.7177033492822966
+          },
+          "regroup": {
+            "correct": 72,
+            "total": 163,
+            "rate": 0.44171779141104295
+          },
+          "complex": {
+            "correct": 733,
+            "total": 1098,
+            "rate": 0.6675774134790529
+          }
+        }
+      },
+      "ARIES": {
+        "tp": 25805,
+        "fp": 473,
+        "fn": 1557,
+        "precision": 0.9820001522185859,
+        "recall": 0.9430962648929172,
+        "f1": 0.9621551081282624,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 23544,
+            "total": 24689,
+            "rate": 0.9536230710032808
+          },
+          "split": {
+            "correct": 324,
+            "total": 517,
+            "rate": 0.6266924564796905
+          },
+          "merge": {
+            "correct": 274,
+            "total": 418,
+            "rate": 0.6555023923444976
+          },
+          "regroup": {
+            "correct": 2,
+            "total": 163,
+            "rate": 0.012269938650306749
+          },
+          "complex": {
+            "correct": 600,
+            "total": 1098,
+            "rate": 0.546448087431694
+          }
+        }
+      },
+      "arXivEdits_CRF": {
+        "tp": 25851,
+        "fp": 699,
+        "fn": 1511,
+        "precision": 0.9736723163841808,
+        "recall": 0.9447774285505446,
+        "f1": 0.9590072711084731,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 23599,
+            "total": 24689,
+            "rate": 0.9558507837498481
+          },
+          "split": {
+            "correct": 243,
+            "total": 517,
+            "rate": 0.4700193423597679
+          },
+          "merge": {
+            "correct": 216,
+            "total": 418,
+            "rate": 0.5167464114832536
+          },
+          "regroup": {
+            "correct": 16,
+            "total": 163,
+            "rate": 0.09815950920245399
+          },
+          "complex": {
+            "correct": 475,
+            "total": 1098,
+            "rate": 0.4326047358834244
+          }
+        }
+      },
+      "MASSAlign": {
+        "tp": 24178,
+        "fp": 1347,
+        "fn": 3184,
+        "precision": 0.947228207639569,
+        "recall": 0.883634237263358,
+        "f1": 0.9143267721746365,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 21561,
+            "total": 24689,
+            "rate": 0.8733039005225
+          },
+          "split": {
+            "correct": 338,
+            "total": 517,
+            "rate": 0.6537717601547389
+          },
+          "merge": {
+            "correct": 290,
+            "total": 418,
+            "rate": 0.69377990430622
+          },
+          "regroup": {
+            "correct": 14,
+            "total": 163,
+            "rate": 0.08588957055214724
+          },
+          "complex": {
+            "correct": 642,
+            "total": 1098,
+            "rate": 0.5846994535519126
+          }
+        }
+      },
+      "arXivEdits_paragraph": {
+        "tp": 25912,
+        "fp": 937,
+        "fn": 1450,
+        "precision": 0.9651011210845841,
+        "recall": 0.9470067977487026,
+        "f1": 0.9559683459076571,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 23497,
+            "total": 24689,
+            "rate": 0.9517193892016688
+          },
+          "split": {
+            "correct": 244,
+            "total": 517,
+            "rate": 0.47195357833655704
+          },
+          "merge": {
+            "correct": 218,
+            "total": 418,
+            "rate": 0.5215311004784688
+          },
+          "regroup": {
+            "correct": 16,
+            "total": 163,
+            "rate": 0.09815950920245399
+          },
+          "complex": {
+            "correct": 478,
+            "total": 1098,
+            "rate": 0.4353369763205829
+          }
+        }
+      },
+      "ECPA_without_competition": {
+        "tp": 26874,
+        "fp": 2356,
+        "fn": 488,
+        "precision": 0.9193978788915498,
+        "recall": 0.9821650464147358,
+        "f1": 0.9497455470737913,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 22113,
+            "total": 24689,
+            "rate": 0.8956620357244117
+          },
+          "split": {
+            "correct": 347,
+            "total": 517,
+            "rate": 0.6711798839458414
+          },
+          "merge": {
+            "correct": 319,
+            "total": 418,
+            "rate": 0.7631578947368421
+          },
+          "regroup": {
+            "correct": 72,
+            "total": 163,
+            "rate": 0.44171779141104295
+          },
+          "complex": {
+            "correct": 738,
+            "total": 1098,
+            "rate": 0.6721311475409836
+          }
+        }
+      },
+      "Core-count_Top-K": {
+        "tp": 26492,
+        "fp": 1116,
+        "fn": 870,
+        "precision": 0.9595769342219647,
+        "recall": 0.9682040786492215,
+        "f1": 0.9638712024740768,
+        "groups": {
+          "one_to_one_including_unchanged": {
+            "correct": 22943,
+            "total": 24689,
+            "rate": 0.9292802462635181
+          },
+          "split": {
+            "correct": 362,
+            "total": 517,
+            "rate": 0.7001934235976789
+          },
+          "merge": {
+            "correct": 322,
+            "total": 418,
+            "rate": 0.7703349282296651
+          },
+          "regroup": {
+            "correct": 79,
+            "total": 163,
+            "rate": 0.48466257668711654
+          },
+          "complex": {
+            "correct": 763,
+            "total": 1098,
+            "rate": 0.6948998178506375
+          }
+        }
+      }
+    }
+  }
+}

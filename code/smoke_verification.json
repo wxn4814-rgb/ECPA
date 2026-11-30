@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "byte_identical_source_files": 13,
+  "original_vs_portable_stage_parity": [
+    "synthetic-identity",
+    "synthetic-split",
+    "synthetic-merge",
+    "synthetic-regroup",
+    "synthetic-normalized"
+  ],
+  "empty_core_metadata_cases": 3,
+  "synthetic_cases": 8,
+  "benchmark_inference_rerun": false,
+  "environment": {
+    "python": "3.13.14",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0"
+  }
+}

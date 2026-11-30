@@ -1,0 +1,139 @@
+[
+  {
+    "case_id": "synthetic-identity",
+    "old": [
+      {
+        "id": "o1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-split",
+    "old": [
+      {
+        "id": "o1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies. Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      },
+      {
+        "id": "n2",
+        "text": "Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-merge",
+    "old": [
+      {
+        "id": "o1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      },
+      {
+        "id": "o2",
+        "text": "Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies. Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-regroup",
+    "old": [
+      {
+        "id": "o1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies. Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      },
+      {
+        "id": "o2",
+        "text": "Silver kites circle distant valleys above winding rivers near ancient towers beyond forest ridges. Golden wheels carry linen parcels through narrow streets toward market stalls beneath painted awnings."
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies. Silver kites circle distant valleys above winding rivers near ancient towers beyond forest ridges."
+      },
+      {
+        "id": "n2",
+        "text": "Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms. Golden wheels carry linen parcels through narrow streets toward market stalls beneath painted awnings."
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-normalized",
+    "old": [
+      {
+        "id": "o1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      },
+      {
+        "id": "o2",
+        "text": "Equation 4"
+      },
+      {
+        "id": "o3",
+        "text": "Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      },
+      {
+        "id": "n2",
+        "text": "Equation 8"
+      },
+      {
+        "id": "n3",
+        "text": "Violet crystals decorate marble shelves while copper vessels reflect sunlight across spacious gallery rooms."
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-no-evidence",
+    "old": [
+      {
+        "id": "o1",
+        "text": "quartz zephyr"
+      }
+    ],
+    "new": [
+      {
+        "id": "n1",
+        "text": "velvet nebula"
+      }
+    ]
+  },
+  {
+    "case_id": "synthetic-empty",
+    "old": [],
+    "new": []
+  },
+  {
+    "case_id": "synthetic-insertion",
+    "old": [],
+    "new": [
+      {
+        "id": "n1",
+        "text": "Amber lanterns illuminate cedar pathways beside quiet gardens during autumn evenings under clear skies."
+      }
+    ]
+  }
+]

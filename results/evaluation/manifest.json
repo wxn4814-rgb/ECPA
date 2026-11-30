@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "scope": "Frozen prediction rescoring; no original paragraph text; inference is not rerun by this export.",
+  "methods": [
+    {
+      "id": "ECPA",
+      "archive_key": "R117",
+      "role": "main",
+      "label": "ECPA",
+      "implementation": "R117_STANDARD_20261120 complete system; candidate multiplier 2"
+    },
+    {
+      "id": "HDDiff",
+      "archive_key": "HDDiff",
+      "role": "main",
+      "label": "HDDiff",
+      "implementation": "official 2.0.4, paragraph adapted; commit bb5af962453cd9b7163d160ce9a10c9ff5606392"
+    },
+    {
+      "id": "Re3-prealign",
+      "archive_key": "Re3",
+      "role": "main",
+      "label": "Re3-prealign",
+      "implementation": "archived reconstructed sentence prealignment with paragraph projection"
+    },
+    {
+      "id": "ARIES",
+      "archive_key": "ARIES",
+      "role": "main",
+      "label": "ARIES",
+      "implementation": "archived official revision-alignment procedure with paragraph adaptation"
+    },
+    {
+      "id": "arXivEdits_CRF",
+      "archive_key": "CRF",
+      "role": "main",
+      "label": "arXivEdits CRF",
+      "implementation": "archived neural sentence aligner, paragraph projected"
+    },
+    {
+      "id": "MASSAlign",
+      "archive_key": "MASSAlign",
+      "role": "main",
+      "label": "MASSAlign",
+      "implementation": "archived official paragraph aligner; similarity threshold 0.3"
+    },
+    {
+      "id": "arXivEdits_paragraph",
+      "archive_key": "arXivEdits_paragraph",
+      "role": "main",
+      "label": "arXivEdits paragraph",
+      "implementation": "archived reconstruction of Appendix B paragraph retrieval"
+    },
+    {
+      "id": "ECPA_without_competition",
+      "archive_key": "R117_no_competition",
+      "role": "ablation",
+      "label": "ECPA without competition",
+      "implementation": "frozen ECPA competition ablation"
+    },
+    {
+      "id": "Core-count_Top-K",
+      "archive_key": "R117_matched_core_TopK",
+      "role": "control",
+      "label": "Count-matched pruning",
+      "implementation": "per-document ECPA core-count matched pruning control"
+    }
+  ],
+  "datasets": [
+    {
+      "id": "re3",
+      "label": "Re3-Sci",
+      "role": "held-out test",
+      "documents": 203,
+      "reference": "re3/reference.json",
+      "paragraph_ids": "re3/paragraph_ids.json",
+      "predictions": {
+        "ECPA": "re3/predictions/ECPA.json",
+        "HDDiff": "re3/predictions/HDDiff.json",
+        "Re3-prealign": "re3/predictions/Re3-prealign.json",
+        "ARIES": "re3/predictions/ARIES.json",
+        "arXivEdits_CRF": "re3/predictions/arXivEdits_CRF.json",
+        "MASSAlign": "re3/predictions/MASSAlign.json",
+        "arXivEdits_paragraph": "re3/predictions/arXivEdits_paragraph.json",
+        "ECPA_without_competition": "re3/predictions/ECPA_without_competition.json",
+        "Core-count_Top-K": "re3/predictions/Core-count_Top-K.json"
+      },
+      "confirmed_reference_edges": 8428,
+      "scored_reference_edges": 8428,
+      "uncertain_edges": 0,
+      "excluded_nodes": 0,
+      "license": {
+        "name": "CC BY-NC 4.0",
+        "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+        "authors": [
+          "Qian Ruan",
+          "Ilia Kuznetsov",
+          "Iryna Gurevych"
+        ],
+        "source_url": "https://tudatalib.ulb.tu-darmstadt.de/handle/tudatalib/4300",
+        "paper_doi": "10.18653/v1/2024.acl-long.255"
+      }
+    },
+    {
+      "id": "aries",
+      "label": "ARIES",
+      "role": "cross-dataset generalization",
+      "documents": 330,
+      "reference": "aries/reference.json",
+      "paragraph_ids": "aries/paragraph_ids.json",
+      "predictions": {
+        "ECPA": "aries/predictions/ECPA.json",
+        "HDDiff": "aries/predictions/HDDiff.json",
+        "Re3-prealign": "aries/predictions/Re3-prealign.json",
+        "ARIES": "aries/predictions/ARIES.json",
+        "arXivEdits_CRF": "aries/predictions/arXivEdits_CRF.json",
+        "MASSAlign": "aries/predictions/MASSAlign.json",
+        "arXivEdits_paragraph": "aries/predictions/arXivEdits_paragraph.json",
+        "ECPA_without_competition": "aries/predictions/ECPA_without_competition.json",
+        "Core-count_Top-K": "aries/predictions/Core-count_Top-K.json"
+      },
+      "confirmed_reference_edges": 27940,
+      "scored_reference_edges": 27362,
+      "uncertain_edges": 235,
+      "excluded_nodes": 2366,
+      "license": {
+        "name": "ODC-BY 1.0",
+        "url": "https://opendatacommons.org/licenses/by/1-0/",
+        "authors": [
+          "Mike D’Arcy",
+          "Alexis Ross",
+          "Erin Bransom",
+          "Bailey Kuehl",
+          "Jonathan Bragg",
+          "Tom Hope",
+          "Doug Downey"
+        ],
+        "source_url": "https://github.com/allenai/aries",
+        "paper_doi": "10.18653/v1/2024.acl-long.377"
+      }
+    }
+  ]
+}
